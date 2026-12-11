@@ -11,7 +11,9 @@ import {
   FaShieldAlt,
   FaEnvelope,
   FaGithub,
-  FaLinkedin
+  FaLinkedin,
+  FaPhoneAlt,
+  FaMapMarkerAlt
 } from 'react-icons/fa';
 
 import { SiFigma } from 'react-icons/si';
@@ -96,37 +98,37 @@ function App() {
       icon: <FaCode />,
       title: 'Smart Contract Development',
       description:
-        'Solidity, Hardhat, OpenZeppelin, contract deployment, testing, and Ethereum smart contract development.'
+        'Solidity, Ethereum smart contracts, OpenZeppelin, contract deployment, automated testing, and Sepolia verification.'
     },
     {
       icon: <FaEthereum />,
       title: 'Blockchain Development',
       description:
-        'Ethereum, Sepolia testnet, EVM-based applications, contract interaction, and blockchain transactions.'
+        'Ethereum, Sepolia testnet, EVM applications, MetaMask, ethers.js, wallet interactions, and blockchain transactions.'
     },
     {
       icon: <FaChartLine />,
       title: 'DeFi & dApps',
       description:
-        'Decentralized applications, crowdfunding platforms, token vesting, contribution tracking, and refund workflows.'
+        'Crowdfunding platforms, token vesting and salary workflows, contribution tracking, claims, revocation, and refunds.'
     },
     {
       icon: <FaReact />,
       title: 'Frontend Development',
       description:
-        'HTML, CSS, JavaScript, React, Next.js, Vite, responsive interfaces, and interactive web applications.'
+        'JavaScript, React, Next.js, Vite, responsive interfaces, wallet flows, and interactive dApp experiences.'
     },
     {
       icon: <FaDatabase />,
       title: 'Backend Development',
       description:
-        'Node.js, Express.js, PostgreSQL, Prisma, REST APIs, and backend integration for decentralized applications.'
+        'Node.js, Express.js, PostgreSQL, Prisma, REST APIs, authentication, and database/event synchronization.'
     },
     {
       icon: <FaShieldAlt />,
       title: 'Testing & Security',
       description:
-        'Hardhat tests, smart contract verification workflows, OpenZeppelin libraries, and validation of contract behavior.'
+        'Hardhat and automated smart-contract testing, OpenZeppelin security patterns, and contract behavior validation.'
     },
     {
       icon: <FaGithub />,
@@ -147,7 +149,7 @@ function App() {
     {
       title: 'Web3 Crowdfunding dApp',
       description:
-        'A decentralized crowdfunding platform where users can create campaigns, contribute ETH, track campaign goals and deadlines, and use the contract withdrawal and refund flows.',
+        'A React/Vite crowdfunding dApp connected to a Solidity contract on Sepolia, with ETH contributions, goals and deadlines, creator withdrawals, and contributor refunds.',
       tech: [
         'Solidity',
         'React',
@@ -157,6 +159,7 @@ function App() {
         'MetaMask',
         'Sepolia'
       ],
+      tests: '12 Hardhat tests passing',
       link: 'https://github.com/Podamekalajagadeesh/crowdfunding-dapp',
       demo: 'https://crowdfunding-dapp-lilac.vercel.app/'
     },
@@ -173,13 +176,14 @@ function App() {
         'ethers.js',
         'MetaMask'
       ],
+      tests: '16 smart-contract tests passing',
       link: 'https://github.com/Podamekalajagadeesh/token-vesting-dapp',
       demo: 'https://tokenvest-bice.vercel.app'
     },
     {
       title: 'FundChain',
       description:
-        'A crowdfunding application combining a web interface, backend APIs, PostgreSQL data storage, and Ethereum smart contracts for campaign creation, contributions, withdrawals, and refunds.',
+        'A full-stack crowdfunding platform with Solidity contracts, Next.js, Express.js, PostgreSQL and Prisma. Includes MetaMask wallet-signature authentication plus REST API and database/event synchronization.',
       tech: [
         'Next.js',
         'React',
@@ -190,8 +194,40 @@ function App() {
         'Solidity',
         'ethers.js'
       ],
+      tests: '41 smart-contract tests passing',
       link: 'https://github.com/Podamekalajagadeesh/Fundchain',
       demo: 'https://fundchain-theta-kohl.vercel.app'
+    }
+  ];
+
+  const education = [
+    {
+      degree: 'B.Tech, Computer Science & Engineering',
+      institution: 'VEMU Institute of Technology',
+      period: '2022–2026'
+    },
+    {
+      degree: 'Intermediate (MPC)',
+      institution: 'Sri Chaitanya, Tirupati, Andhra Pradesh',
+      period: '2020–2022'
+    },
+    {
+      degree: 'SSC',
+      institution: 'Sai Srinivasa High School, Vadamalapeta',
+      period: '2019–2020'
+    }
+  ];
+
+  const certifications = [
+    {
+      name: 'AWS Node Runners for BNB Chain',
+      issuer: 'Binance Academy',
+      period: 'May 2025'
+    },
+    {
+      name: 'Blockchain Fundamentals Certification',
+      issuer: 'Chainlink Labs',
+      period: 'Jan 2025'
     }
   ];
 
@@ -213,7 +249,7 @@ function App() {
           </motion.div>
 
           <div className="nav-links">
-            {['about', 'skills', 'projects', 'contact'].map((link) => (
+            {['about', 'skills', 'projects', 'education', 'contact'].map((link) => (
               <motion.a
                 key={link}
                 href={`#${link}`}
@@ -251,7 +287,7 @@ function App() {
             />
 
             <h1>Jagadeesh</h1>
-            <h2>Web3 Developer & Blockchain Engineer</h2>
+            <h2>Web3 / Blockchain Developer</h2>
 
             <div className="tech-symbols">
               <motion.div
@@ -323,10 +359,9 @@ function App() {
             </div>
 
             <p>
-              I build blockchain-powered applications and smart contracts
-              focused on practical Web3 use cases. My projects include
-              decentralized crowdfunding, token vesting, and full-stack
-              applications integrated with Ethereum wallets.
+              Entry-level Web3 developer building Ethereum dApps and smart
+              contracts with Solidity, React, ethers.js, and Hardhat. Seeking
+              an internship or junior role in blockchain development.
             </p>
 
             <div className="cta-buttons">
@@ -357,6 +392,16 @@ function App() {
                 whileTap={{ scale: 0.95 }}
               >
                 GitHub
+              </motion.a>
+
+              <motion.a
+                href="/Podamekala-Jagadeesh-Resume.pdf"
+                download
+                className="btn btn-secondary"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+              >
+                Download Resume
               </motion.a>
             </div>
           </motion.div>
@@ -427,6 +472,8 @@ function App() {
                   ))}
                 </div>
 
+                <p className="project-tests">{project.tests}</p>
+
                 <a
                   href={project.link}
                   className="btn btn-secondary"
@@ -447,6 +494,55 @@ function App() {
                 </a>
               </motion.div>
             ))}
+          </div>
+        </section>
+
+        {/* Resume education and certifications */}
+        <section className="section" id="education">
+          <motion.h2
+            className="section-title"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            viewport={{ once: true }}
+          >
+            Education & Certifications
+          </motion.h2>
+
+          <div className="resume-grid">
+            <motion.div
+              className="resume-card glass fade-in"
+              initial={{ opacity: 0, y: 50 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
+            >
+              <h3>Education</h3>
+              {education.map((item) => (
+                <div className="resume-item" key={item.degree}>
+                  <strong>{item.degree}</strong>
+                  <span>{item.institution}</span>
+                  <small>{item.period}</small>
+                </div>
+              ))}
+            </motion.div>
+
+            <motion.div
+              className="resume-card glass fade-in"
+              initial={{ opacity: 0, y: 50 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.1 }}
+              viewport={{ once: true }}
+            >
+              <h3>Certifications</h3>
+              {certifications.map((item) => (
+                <div className="resume-item" key={item.name}>
+                  <strong>{item.name}</strong>
+                  <span>{item.issuer}</span>
+                  <small>{item.period}</small>
+                </div>
+              ))}
+            </motion.div>
           </div>
         </section>
 
@@ -478,6 +574,16 @@ function App() {
             <div className="contact-info">
               <motion.div
                 className="contact-item"
+                onClick={() => window.open('tel:+917815952277')}
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+              >
+                <FaPhoneAlt className="contact-icon" />
+                <p>+91 7815952277</p>
+              </motion.div>
+
+              <motion.div
+                className="contact-item"
                 onClick={handleEmailClick}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
@@ -504,6 +610,15 @@ function App() {
               >
                 <FaLinkedin className="contact-icon" />
                 <p>linkedin.com/in/podamekalajagadeesh</p>
+              </motion.div>
+
+              <motion.div
+                className="contact-item"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+              >
+                <FaMapMarkerAlt className="contact-icon" />
+                <p>Tirupati, Andhra Pradesh</p>
               </motion.div>
             </div>
           </motion.div>

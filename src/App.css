@@ -428,6 +428,54 @@
   color: var(--neon-cyan);
 }
 
+.project-tests {
+  color: var(--neon-cyan) !important;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Resume Education and Certifications */
+.resume-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.resume-card {
+  padding: 30px;
+}
+
+.resume-card h3 {
+  color: var(--neon-cyan);
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+}
+
+.resume-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.resume-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.resume-item strong {
+  color: var(--text-primary);
+}
+
+.resume-item span,
+.resume-item small {
+  color: var(--text-secondary);
+}
+
 /* Contact Section */
 .contact-content {
   text-align: center;
@@ -608,6 +656,11 @@ footer p {
   .contact-info {
     flex-direction: column;
     gap: 20px;
+  }
+
+  .resume-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
   }
 }
 
